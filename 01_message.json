@@ -1,0 +1,11 @@
+{
+  "wa_id": "919999888877",
+  "name": "Alice",
+  "direction": "inbound",
+  "meta_msg_id": "ABCD1234",
+  "text": {
+    "body": "Hello from webhook!"
+  },
+  "timestamp": 1723586400,
+  "status": "delivered"
+}
